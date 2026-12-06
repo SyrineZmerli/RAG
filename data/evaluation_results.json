@@ -1,0 +1,202 @@
+[
+  {
+    "test_id": "T1",
+    "category": "explicite",
+    "question": "Quels sont les trois paradigmes principaux du RAG présentés dans le survey de Gao et al. ?",
+    "expected_answer": "Les trois paradigmes principaux sont Naive RAG, Advanced RAG et Modular RAG (rag_survey_gao_2023.pdf).",
+    "generated_answer": "[Génération LLM non exécutée : clé API absente — retrieval Top-k vérifié]",
+    "insufficient_info": false,
+    "top_similarity": 0.6273,
+    "retrieved_sources": [
+      {
+        "rank": 1,
+        "source": "rag_survey_gao_2023.pdf",
+        "page": 16,
+        "similarity": 0.6273,
+        "excerpt": "language models with extensive non-parameterized data from\nexternal knowledge bases. The survey showcases the evolution\nof RAG technologies and their application on many different\ntasks. The analysis outlines three devel"
+      },
+      {
+        "rank": 2,
+        "source": "rag_survey_gao_2023.pdf",
+        "page": 4,
+        "similarity": 0.6182,
+        "excerpt": "4\nFig. 3.\nComparison between the three paradigms of RAG. (Left) Naive RAG mainly consists of three parts: indexing, retrieval and generation. (Middle)\nAdvanced RAG proposes multiple optimization strategies around pre-ret"
+      },
+      {
+        "rank": 3,
+        "source": "rag_survey_gao_2023.pdf",
+        "page": 2,
+        "similarity": 0.5887,
+        "excerpt": "The paper unfolds as follows: Section II introduces the\nmain concept and current paradigms of RAG. The following\nthree sections explore core components—“Retrieval”, “Generation” and “Augmentation”, respectively. Section "
+      },
+      {
+        "rank": 4,
+        "source": "rag_survey_gao_2023.pdf",
+        "page": 1,
+        "similarity": 0.5861,
+        "excerpt": "It meticulously scrutinizes the tripartite foundation of RAG\nframeworks, which includes the retrieval, the generation and the\naugmentation techniques. The paper highlights the state-of-theart technologies embedded in eac"
+      }
+    ],
+    "citations": []
+  },
+  {
+    "test_id": "T2",
+    "category": "explicite",
+    "question": "Quels sont les quatre éléments constitutifs d'un prompt selon le Prompt Engineering Guide ?",
+    "expected_answer": "Un prompt peut contenir : Instruction, Context, Input Data et Output Indicator (prompt_engineering_intro_dair.md).",
+    "generated_answer": "[Génération LLM non exécutée : clé API absente — retrieval Top-k vérifié]",
+    "insufficient_info": false,
+    "top_similarity": 0.6377,
+    "retrieved_sources": [
+      {
+        "rank": 1,
+        "source": "prompt_engineering_intro_dair.md",
+        "page": "N/A",
+        "similarity": 0.6377,
+        "excerpt": "## Elements of a Prompt\n\nAs we cover more and more examples and applications that are possible with prompt engineering, you will notice that there are certain elements that make up a prompt.\n\nA prompt can contain any of "
+      },
+      {
+        "rank": 2,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 5,
+        "similarity": 0.5995,
+        "excerpt": "Prompt Order Variations.\nAs later described in Section 5, we experimented with different orders of presenting the\nquestion and relevant information to the model. The exact structure of the final prompt can significantly "
+      },
+      {
+        "rank": 3,
+        "source": "prompt_engineering_advanced_dair.md",
+        "page": "N/A",
+        "similarity": 0.5989,
+        "excerpt": "# Advanced Prompting\nBy this point, it should be obvious that it helps to improve prompts to get better results on different tasks. That's the whole idea behind prompt engineering.\n\nWhile those examples were fun, let's c"
+      },
+      {
+        "rank": 4,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 2,
+        "similarity": 0.5759,
+        "excerpt": "details.\nThe remainder of this paper is organized as follows. In Section 2, we present an overview of related work, including\nretrieval-augmented approaches, chain-of-thought prompting, and benchmarks for long-context LL"
+      }
+    ],
+    "citations": []
+  },
+  {
+    "test_id": "T3",
+    "category": "multi-passages",
+    "question": "Comment le Chain-of-Thought (CoT) et la Self-Consistency améliorent-ils les tâches de raisonnement par rapport au few-shot standard ?",
+    "expected_answer": "Le Chain-of-Thought introduit des étapes de raisonnement intermédiaires là où le few-shot standard échoue sur les calculs complexes, et la Self-Consistency échantillonne plusieurs chemins de raisonnement pour retenir la réponse majoritaire la plus cohérente (prompt_engineering_advanced_dair.md).",
+    "generated_answer": "[Génération LLM non exécutée : clé API absente — retrieval Top-k vérifié]",
+    "insufficient_info": false,
+    "top_similarity": 0.7329,
+    "retrieved_sources": [
+      {
+        "rank": 1,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 3,
+        "similarity": 0.7329,
+        "excerpt": "2.3\nChain-of-Thought Reasoning\nChain-of-thought (CoT) prompting has shown that LLMs can significantly improve on complex tasks by producing\nintermediate reasoning steps (Wei et al., 2022). However, when crucial facts are"
+      },
+      {
+        "rank": 2,
+        "source": "prompt_engineering_advanced_dair.md",
+        "page": "N/A",
+        "similarity": 0.7314,
+        "excerpt": "## Self-Consistency\n\nPerhaps one of the more advanced techniques out there for prompt engineering is self-consistency. Proposed by [Wang et al. (2022)](https://arxiv.org/pdf/2203.11171.pdf), self-consistency aims \"to rep"
+      },
+      {
+        "rank": 3,
+        "source": "prompt_engineering_advanced_dair.md",
+        "page": "N/A",
+        "similarity": 0.6339,
+        "excerpt": "## Chain-of-Thought Prompting\n\nIntroduced in [Wei et al. (2022)](https://arxiv.org/abs/2201.11903), chain-of-thought (CoT) prompting enables complex reasoning capabilities through intermediate reasoning steps. You can co"
+      },
+      {
+        "rank": 4,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 10,
+        "similarity": 0.6297,
+        "excerpt": "question, instructions, and context can yield different outcomes, particularly in large contexts where the model may lose\nfocus.\nLimitations.\nAlthough our single-pass design reduces complexity, it may be insufficient whe"
+      }
+    ],
+    "citations": []
+  },
+  {
+    "test_id": "T4",
+    "category": "reformulation",
+    "question": "Comment simuler la recherche documentaire dans un long contexte en un seul appel LLM grâce à l'ingénierie de prompt ?",
+    "expected_answer": "La méthode demande au LLM en une seule passe d'étiqueter (tagger) d'abord les passages pertinents dans le long contexte, de résumer leurs détails clés, puis d'appliquer un raisonnement Chain-of-Thought pour synthétiser la réponse finale (emulating_rag_prompting_2025.pdf).",
+    "generated_answer": "[Génération LLM non exécutée : clé API absente — retrieval Top-k vérifié]",
+    "insufficient_info": false,
+    "top_similarity": 0.5266,
+    "retrieved_sources": [
+      {
+        "rank": 1,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 1,
+        "similarity": 0.5266,
+        "excerpt": "documents—including entire novels, legal contracts, or scientific reports—in a single prompt. Despite this progress,\nLLMs still face critical challenges when dealing with very long inputs containing dispersed, multi-face"
+      },
+      {
+        "rank": 2,
+        "source": "rag_survey_gao_2023.pdf",
+        "page": 5,
+        "similarity": 0.4804,
+        "excerpt": "to a student internalizing knowledge over time, suitable for\nscenarios requiring replication of specific structures, styles, or\nformats.\nRAG excels in dynamic environments by offering realtime knowledge updates and effec"
+      },
+      {
+        "rank": 3,
+        "source": "prompt_engineering_advanced_dair.md",
+        "page": "N/A",
+        "similarity": 0.4511,
+        "excerpt": "## Generated Knowledge Prompting\n\nLLMs continue to be improved and one popular technique includes the ability to incorporate knowledge or information to help the model make more accurate predictions.\n\nUsing a similar ide"
+      },
+      {
+        "rank": 4,
+        "source": "rag_survey_gao_2023.pdf",
+        "page": 10,
+        "similarity": 0.4471,
+        "excerpt": "through reinforcement learning is a potential approach. For\ninstance, manually annotating the final generated answers\nand then providing feedback through reinforcement learning.\nIn addition to aligning with human prefere"
+      }
+    ],
+    "citations": []
+  },
+  {
+    "test_id": "T5",
+    "category": "absente",
+    "question": "Quelle est la recette traditionnelle de la bouillabaisse marseillaise et son temps de cuisson ?",
+    "expected_answer": "Refus attendu : information absente du corpus documentaire, aucune source inventée.",
+    "generated_answer": "Information insuffisante dans le corpus documentaire (seuil de similarité non atteint).",
+    "insufficient_info": true,
+    "top_similarity": 0.2692,
+    "retrieved_sources": [
+      {
+        "rank": 1,
+        "source": "prompt_engineering_advanced_dair.md",
+        "page": "N/A",
+        "similarity": 0.2692,
+        "excerpt": "*Prompt:*\n```\nA \"whatpu\" is a small, furry animal native to Tanzania. An example of a sentence that uses\nthe word whatpu is:\nWe were traveling in Africa and we saw these very cute whatpus.\nTo do a \"farduddle\" means to ju"
+      },
+      {
+        "rank": 2,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 1,
+        "similarity": 0.2082,
+        "excerpt": "In parallel, Chain-of-Thought (CoT) prompting has emerged as a powerful technique for guiding LLMs through\nexplicit intermediate reasoning steps (Wei et al., 2022). By illustrating a sequence of thought processes in the "
+      },
+      {
+        "rank": 3,
+        "source": "emulating_rag_prompting_2025.pdf",
+        "page": 4,
+        "similarity": 0.2042,
+        "excerpt": "A PREPRINT - FEBRUARY 19, 2025\nFigure 1: Pipeline of Our Proposed Method\n3. Chain-of-Thought Reasoning / Synthesis.\n4. Final Answer Generation.\nBelow, we delve into each step in more detail.\n3.2\nStep 1: Tagging / Relevan"
+      },
+      {
+        "rank": 4,
+        "source": "prompt_engineering_intro_dair.md",
+        "page": "N/A",
+        "similarity": 0.2008,
+        "excerpt": "For instance:\n\n*Prompt:*\n```\n### Instruction ###\nTranslate the text below to Spanish:\n\nText: \"hello!\"\n```\n\n*Output:*\n```\n¡Hola!\n```\n\n### Specificity\nBe very specific about the instruction and task you want the model to p"
+      }
+    ],
+    "citations": []
+  }
+]

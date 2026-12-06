@@ -1,0 +1,37 @@
+{
+  "theme": "Prompt Engineering & Retrieval-Augmented Generation (RAG)",
+  "documents": [
+    {
+      "filename": "rag_survey_gao_2023.pdf",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "author": "Yunfan Gao et al. (arXiv:2312.10997)",
+      "format": "PDF",
+      "pages": "21 pages",
+      "source_url": "https://arxiv.org/pdf/2312.10997"
+    },
+    {
+      "filename": "emulating_rag_prompting_2025.pdf",
+      "title": "Emulating Retrieval Augmented Generation via Prompt Engineering for Enhanced Long Context Comprehension in LLMs",
+      "author": "Joon Park et al. (arXiv:2502.12462)",
+      "format": "PDF",
+      "pages": "11 pages",
+      "source_url": "https://arxiv.org/pdf/2502.12462"
+    },
+    {
+      "filename": "prompt_engineering_intro_dair.md",
+      "title": "Prompt Engineering Guide — Prompting Introduction",
+      "author": "DAIR.AI",
+      "format": "Markdown",
+      "pages": "~3 pages eq. (267 lignes)",
+      "source_url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-intro.md"
+    },
+    {
+      "filename": "prompt_engineering_advanced_dair.md",
+      "title": "Prompt Engineering Guide — Advanced Prompting Techniques",
+      "author": "DAIR.AI",
+      "format": "Markdown",
+      "pages": "~5 pages eq. (419 lignes)",
+      "source_url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-advanced-usage.md"
+    }
+  ]
+}

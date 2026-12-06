@@ -3,6 +3,16 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sqlite3
+import sys
+
+if sqlite3.sqlite_version_info < (3, 35, 0):
+    try:
+        import pysqlite3
+
+        sys.modules["sqlite3"] = pysqlite3
+    except ImportError:
+        pass
 
 import chromadb
 

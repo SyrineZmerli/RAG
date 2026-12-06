@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+import gc
 
 from .chunker import DocumentChunk, chunk_documents, get_chunking_stats
 from .config import RAGConfig
@@ -76,6 +77,7 @@ class RAGPipeline:
             embeddings=embeddings,
             reset=reset,
         )
+        gc.collect()
         return BuildArtifacts(
             corpus_files=corpus_files,
             raw_documents=raw_docs,

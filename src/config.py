@@ -43,6 +43,19 @@ def sanitize_api_key(raw_key: str | None) -> str:
     return cleaned
 
 
+def _read_streamlit_secret(name: str) -> str:
+    """Safely read a secret from Streamlit Secrets when running on Streamlit Cloud."""
+    try:
+        import streamlit as st
+
+        if hasattr(st, "secrets"):
+            val = st.secrets.get(name, "")
+            return str(val) if val else ""
+    except Exception:
+        return ""
+    return ""
+
+
 @dataclass
 class RAGConfig:
     """Configuration values for corpus loading, chunking, indexing, retrieval, and generation."""
@@ -73,8 +86,13 @@ class RAGConfig:
         return self.gemini_model
 
     def resolve_api_key(self, explicit_key: str | None = None) -> str:
-        """Resolve the Gemini API key from explicit input or environment variables."""
+        """Resolve the Gemini API key from explicit input, env vars, or Streamlit Secrets."""
         cleaned_explicit = sanitize_api_key(explicit_key)
         if cleaned_explicit:
             return cleaned_explicit
-        return sanitize_api_key(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"))
+        env_val = sanitize_api_key(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"))
+        if env_val:
+            return env_val
+        return sanitize_api_key(
+            _read_streamlit_secret("GEMINI_API_KEY") or _read_streamlit_secret("GOOGLE_API_KEY")
+        )
